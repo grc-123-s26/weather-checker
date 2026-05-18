@@ -17,6 +17,21 @@ public class WeatherSummary {
      */
     public static void main(String[] args) {
         // Implement this method!
+
+        Scanner console = new Scanner(System.in); 
+
+        if (!console.hasNextDoor()){
+            return; 
+        }
+
+        double temp = console.nextDouble();
+
+        double max = temp;
+        double min = temp;
+        double sum = temp; 
+        int count = 1;
+
+        
         // Hint: use Scanner. nextDouble() and hasNextDouble() will be helpful here!
     }
 }
