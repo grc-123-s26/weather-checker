@@ -7,7 +7,7 @@ public class WeatherSummary {
      * 66.4
      * 77.1
      * 72.6
-     * 
+     *   SONIC THE HEDGEHOG
      * Example output:
      * Max: 66.4
      * Min: 77.1
