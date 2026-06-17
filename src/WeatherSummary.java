@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class WeatherSummary {
     /**
      * Reads newline-delimted temperatures from System.in and prints summary
@@ -50,6 +52,15 @@ public class WeatherSummary {
             sum += temp;
             count++;
         }
+
+
+        double average = sun / count;
+        System.out.println("Max: " + max);
+        System.out.println("Min: " + min);
+        System.out.println("Average: " + average);
+
+        console.close();
+
 
     }
 }
