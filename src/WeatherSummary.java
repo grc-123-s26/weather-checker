@@ -33,5 +33,23 @@ public class WeatherSummary {
 
         
         // Hint: use Scanner. nextDouble() and hasNextDouble() will be helpful here!
+
+
+        while(console.hasNextDouble()){
+            temp = console,hasNextDouble()) {
+                temp = console.nextDouble();
+            }
+
+            if (temp > max){
+                max = temp;
+            }
+            if (temp > min){
+                min = temp;
+            }
+
+            sum += temp;
+            count++;
+        }
+
     }
 }
